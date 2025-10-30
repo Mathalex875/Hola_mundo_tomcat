@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hola Mundo!</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #e0e7ff, #f3f4f6);
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            margin-top: 30px;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #1d4ed8;
+        }
+
+        /* Contenedor del formulario */
+        form {
+            background-color: white;
+            padding: 25px 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        label {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #1f2937;
+        }
+
+        input {
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus {
+            border-color: #2563eb;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #2563eb;
+            color: white;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #1e40af;
+        }
+
+        /* Links */
+        .links {
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+<h1>Hola mundo</h1>
+<h1>Hola mundo</h1>
+<a href=/HolaMudo/holaServlet?saludo=hola&nombre=KeninUwu&id=12345>Saludar desde el servlet</a>
+<br>
+<a href =/HolaMudo/parametros?id=1235>Enviamos el id</a>
+<br><br>
+
+<form action="/HolaMudo/formulario" method="post" align="center">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre">
+    <br><br>
+    <label for="apellido">Apellido:</label>
+    <input type="text" id="apellido" name="apellido">
+    <br><br>
+    <label for="direccion">Direccion:</label>
+    <input type="text" id="direccion" name="direccion">
+    <br><br>
+    <label for="cedula">Cedula:</label>
+    <input type="text" id="cedula" name="cedula">
+    <br><br>
+    <label for="fechaNacimento">Fehca Nacimeinto:</label>
+    <input type="date" id="fechaNacimento" name="fechaNacimiento">
+    <br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+    <button type="submit" >Enviar</button>
+</form>
+</body>
+</html>
